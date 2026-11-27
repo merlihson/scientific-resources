@@ -610,3 +610,9 @@
 610. Poly-EPO: Training Exploratory Reasoning Models
 611. ARE: Scaling Up Agent Environments and Evaluations
 612. NIV: Neural Axis Variations for Variable Font Generation
+613. Gefen: Optimized Stochastic Optimizer
+614. Integrating Semantic and Statistical Features for Authorial Clustering of Qumran
+615. Towards a Science of Scaling Agent Systems
+616. ArgMaxRL: Generalizing MaxRL to Continuous Rewards
+618. Outcome-Based RL Provably Leads Transformers to Reason, but Only With the Right Data
+619. Rosa: A Robotics Foundation Model Serving System for Robot Factories

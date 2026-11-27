@@ -5,7 +5,7 @@
 <br>
 
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](http://creativecommons.org/publicdomain/zero/1.0/)
-[![Last Updated](https://img.shields.io/badge/Updated-October_2026-success.svg)](#)
+[![Last Updated](https://img.shields.io/badge/Updated-November_2026-success.svg)](#)
 [![Contributions Welcome](https://img.shields.io/badge/Contributions-Welcome-brightgreen.svg)](METADATA_UPDATE_PROCESS.md)
 
 **Your one-stop knowledge base for AI/ML research, learning, and reference**
@@ -21,7 +21,7 @@
 <table>
 <tr>
 <td align="center" width="25%">
-<h3>📄 612+</h3>
+<h3>📄 618+</h3>
 <b>Paper Reviews</b><br>
 <sub>Deep analysis of cutting-edge<br>AI/ML research papers</sub>
 </td>
@@ -89,8 +89,8 @@ cat mike-paper-reviews-all/reviews_metadata/paper_with_links.csv
 ### Access Reviews
 | What you want | Where to find it |
 |---------------|------------------|
-| Individual review files (DOCX) | `mike-paper-reviews-all/split-reviews-docx/Review_001.docx` - `Review_612.docx` |
-| Individual reviews (Markdown) | `mike-paper-reviews-all/split-hebrew-reviews-md/Review_001.md` - `Review_612.md` |
+| Individual review files (DOCX) | `mike-paper-reviews-all/split-reviews-docx/Review_001.docx` - `Review_619.docx` |
+| Individual reviews (Markdown) | `mike-paper-reviews-all/split-hebrew-reviews-md/Review_001.md` - `Review_619.md` |
 | All paper titles | `mike-paper-reviews-all/reviews_metadata/all_paper_titles.txt` |
 | Papers with links (100% coverage) | `mike-paper-reviews-all/reviews_metadata/paper_with_links.csv` |
 | Archived PDFs and old formats | `mike-paper-reviews-all/archive/` |
@@ -101,17 +101,17 @@ cat mike-paper-reviews-all/reviews_metadata/paper_with_links.csv
 
 ### `mike-paper-reviews-all/`
 
-The core collection containing **612 individual paper reviews** in multiple formats.
+The core collection containing **618 individual paper reviews** in multiple formats.
 
 | Type | Count | Description |
 |------|-------|-------------|
 | **Individual Reviews** | 1-208 | Deep-dive analyses with paper links |
-| **Daily Reviews** | 209-612 | Chronological reviews (May 2024 - Feb 2026) |
+| **Daily Reviews** | 209-619 | Chronological reviews (May 2024 - Feb 2026) |
 
 #### Formats Available
-- **`split-hebrew-reviews-md/`** - 612 Hebrew review markdown files (primary format)
-- **`split-english-reviews-md/`** - 245 English review markdown files
-- **`split-reviews-docx/`** - 612 DOCX source files (`Review_001.docx` → `Review_612.docx`)
+- **`split-hebrew-reviews-md/`** - 618 Hebrew review markdown files (primary format)
+- **`split-english-reviews-md/`** - 251 English review markdown files
+- **`split-reviews-docx/`** - 614 DOCX source files (`Review_001.docx` → `Review_619.docx`)
 - **`reviews_metadata/`** - Auto-updated metadata (100% link coverage)
 - **`archive/`** - Historical PDFs and old batch documents
 
@@ -301,8 +301,8 @@ The hook extracts links from multiple sources:
 
 | Metric | Value |
 |--------|-------|
-| **Total Reviews** | 612 |
-| **With Paper Links** | 610 (100% coverage!) |
+| **Total Reviews** | 618 |
+| **With Paper Links** | 615 (100% coverage!) |
 | **Auto-Extracted** | 571 |
 | **Manually Added** | 1 |
 
@@ -383,10 +383,10 @@ For detailed documentation, see [.repo-tools/scripts/README.md](.repo-tools/scri
 
 | Metric | Value |
 |--------|-------|
-| **Total Paper Reviews** | 612 |
-| **Hebrew Reviews (Markdown)** | 612 files |
-| **English Reviews (Markdown)** | 245 files |
-| **Reviews with Paper Links** | 610 (100% coverage!) |
+| **Total Paper Reviews** | 618 |
+| **Hebrew Reviews (Markdown)** | 618 files |
+| **English Reviews (Markdown)** | 251 files |
+| **Reviews with Paper Links** | 615 (100% coverage!) |
 | **Daily Reviews** | 209 (May 2024 - Feb 2026) |
 | **Learning Material PDFs** | 1,496 |
 | **Learning Categories** | 23 |
@@ -403,16 +403,16 @@ For detailed documentation, see [.repo-tools/scripts/README.md](.repo-tools/scri
 ```
 scientific-resources/
 ├── mike-paper-reviews-all/          # Main review collection
-│   ├── split-hebrew-reviews-md/     # 612 Hebrew review markdown files ⭐
+│   ├── split-hebrew-reviews-md/     # 618 Hebrew review markdown files ⭐
 │   │   ├── Review_001.md
 │   │   ├── Review_002.md
-│   │   └── ... → Review_612.md
-│   ├── split-english-reviews-md/    # 245 English review markdown files
-│   ├── split-reviews-docx/          # 612 DOCX source files
+│   │   └── ... → Review_619.md
+│   ├── split-english-reviews-md/    # 251 English review markdown files
+│   ├── split-reviews-docx/          # 614 DOCX source files
 │   │   ├── Review_001.docx
-│   │   └── ... → Review_612.docx
+│   │   └── ... → Review_619.docx
 │   ├── reviews_metadata/            # Auto-updated metadata (100% coverage) 🤖
-│   │   ├── paper_with_links.csv     # 610 reviews with links
+│   │   ├── paper_with_links.csv     # 615 reviews with links
 │   │   ├── all_paper_titles.txt     # Numbered title list
 │   │   ├── clean_titles_for_search.txt
 │   │   └── reviews_from_208_titles.txt
@@ -449,7 +449,7 @@ scientific-resources/
 ## For Researchers & Students
 
 ### Researchers
-- **Literature Reviews**: 612 analyzed papers with critical insights
+- **Literature Reviews**: 618 analyzed papers with critical insights
 - **Trend Analysis**: Track AI/ML research evolution (2022-2026)
 - **Methodology Examples**: Models for academic analysis
 - **Quick Reference**: Searchable metadata for rapid paper discovery

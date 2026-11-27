@@ -1,5 +1,5 @@
 # 📚 Paper Titles from Reviews 208+ (Auto-generated)
-# Successfully extracted: 405 titles
+# Successfully extracted: 411 titles
 
   1. Training LLMs over Neurally Compressed Text
   2. 2BP: 2-Stage Backpropagation
@@ -406,3 +406,9 @@
   403. Poly-EPO: Training Exploratory Reasoning Models
   404. ARE: Scaling Up Agent Environments and Evaluations
   405. NIV: Neural Axis Variations for Variable Font Generation
+  406. Gefen: Optimized Stochastic Optimizer
+  407. Integrating Semantic and Statistical Features for Authorial Clustering of Qumran
+  408. Towards a Science of Scaling Agent Systems
+  409. ArgMaxRL: Generalizing MaxRL to Continuous Rewards
+  410. Outcome-Based RL Provably Leads Transformers to Reason, but Only With the Right Data
+  411. Rosa: A Robotics Foundation Model Serving System for Robot Factories

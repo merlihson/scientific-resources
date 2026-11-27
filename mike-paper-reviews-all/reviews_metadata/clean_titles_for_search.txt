@@ -610,3 +610,9 @@ THE AI LAYOFF TRAP
 Poly-EPO: Training Exploratory Reasoning Models
 ARE: Scaling Up Agent Environments and Evaluations
 NIV: Neural Axis Variations for Variable Font Generation
+Gefen: Optimized Stochastic Optimizer
+Integrating Semantic and Statistical Features for Authorial Clustering of Qumran
+Towards a Science of Scaling Agent Systems
+ArgMaxRL: Generalizing MaxRL to Continuous Rewards
+Outcome-Based RL Provably Leads Transformers to Reason, but Only With the Right Data
+Rosa: A Robotics Foundation Model Serving System for Robot Factories

@@ -3,7 +3,7 @@ Daily Paper Review by Itai and Mike: 29.08.26, Review 615
 
 Towards a Science of Scaling Agent Systems
 
-Let's start with a short background that will help us understand the paper better. The trend that began in 2024 (with MetaGPT (https://arxiv.org/pdf/2308.00352) and ChatDev (https://arxiv.org/abs/2307.07924)) introduced a very intuitive idea: build a "virtual organization" made of a PM agent (project or product manager) that sets priorities, a team lead that breaks projects into tasks, a dev that writes code, a QA that tests, and so on.
+Let's start with a short background that will help us understand the paper better. The trend that began in 2024 (with MetaGPT and ChatDev) introduced a very intuitive idea: build a "virtual organization" made of a PM agent (project or product manager) that sets priorities, a team lead that breaks projects into tasks, a dev that writes code, a QA that tests, and so on.
 
 The idea sounded logical and showed interesting performance, which led to a lot of hype around it (papers, tools, repos). Interestingly, it has recently been enjoying renewed popularity.
 
