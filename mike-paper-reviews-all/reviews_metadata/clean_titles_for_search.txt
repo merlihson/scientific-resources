@@ -617,6 +617,7 @@ ArgMaxRL: Generalizing MaxRL to Continuous Rewards
 Navier-Stokes lost in translation: Why Lean verification of AI autoformalisation does not guarantee correct natural language proofs
 Outcome-Based RL Provably Leads Transformers to Reason, but Only With the Right Data
 Rosa: A Robotics Foundation Model Serving System for Robot Factories
+Harness²: Recursive Agent Harnessing for an Open World
 Solve the Loop: Attractor Models for Language and Reasoning
 A Single Neuron Is Sufficient to Bypass Safety Alignment in Large Language Models
 Negation Neglect: When models fail to learn negations in training

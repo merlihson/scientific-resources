@@ -617,6 +617,7 @@
 617. Navier-Stokes lost in translation: Why Lean verification of AI autoformalisation does not guarantee correct natural language proofs
 618. Outcome-Based RL Provably Leads Transformers to Reason, but Only With the Right Data
 619. Rosa: A Robotics Foundation Model Serving System for Robot Factories
+621. Harness²: Recursive Agent Harnessing for an Open World
 622. Solve the Loop: Attractor Models for Language and Reasoning
 623. A Single Neuron Is Sufficient to Bypass Safety Alignment in Large Language Models
 624. Negation Neglect: When models fail to learn negations in training

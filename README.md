@@ -21,7 +21,7 @@
 <table>
 <tr>
 <td align="center" width="25%">
-<h3>📄 718+</h3>
+<h3>📄 719+</h3>
 <b>Paper Reviews</b><br>
 <sub>Deep analysis of cutting-edge<br>AI/ML research papers</sub>
 </td>
@@ -101,7 +101,7 @@ cat mike-paper-reviews-all/reviews_metadata/paper_with_links.csv
 
 ### `mike-paper-reviews-all/`
 
-The core collection containing **718 individual paper reviews** in multiple formats.
+The core collection containing **719 individual paper reviews** in multiple formats.
 
 | Type | Count | Description |
 |------|-------|-------------|
@@ -109,9 +109,9 @@ The core collection containing **718 individual paper reviews** in multiple form
 | **Daily Reviews** | 209-720 | Chronological reviews (May 2024 - Feb 2026) |
 
 #### Formats Available
-- **`split-hebrew-reviews-md/`** - 718 Hebrew review markdown files (primary format)
-- **`split-english-reviews-md/`** - 351 English review markdown files
-- **`split-reviews-docx/`** - 614 DOCX source files (`Review_001.docx` → `Review_720.docx`)
+- **`split-hebrew-reviews-md/`** - 719 Hebrew review markdown files (primary format)
+- **`split-english-reviews-md/`** - 352 English review markdown files
+- **`split-reviews-docx/`** - 615 DOCX source files (`Review_001.docx` → `Review_720.docx`)
 - **`reviews_metadata/`** - Auto-updated metadata (100% link coverage)
 - **`archive/`** - Historical PDFs and old batch documents
 
@@ -301,8 +301,8 @@ The hook extracts links from multiple sources:
 
 | Metric | Value |
 |--------|-------|
-| **Total Reviews** | 718 |
-| **With Paper Links** | 696 (100% coverage!) |
+| **Total Reviews** | 719 |
+| **With Paper Links** | 697 (100% coverage!) |
 | **Auto-Extracted** | 571 |
 | **Manually Added** | 1 |
 
@@ -383,10 +383,10 @@ For detailed documentation, see [.repo-tools/scripts/README.md](.repo-tools/scri
 
 | Metric | Value |
 |--------|-------|
-| **Total Paper Reviews** | 718 |
-| **Hebrew Reviews (Markdown)** | 718 files |
-| **English Reviews (Markdown)** | 351 files |
-| **Reviews with Paper Links** | 696 (100% coverage!) |
+| **Total Paper Reviews** | 719 |
+| **Hebrew Reviews (Markdown)** | 719 files |
+| **English Reviews (Markdown)** | 352 files |
+| **Reviews with Paper Links** | 697 (100% coverage!) |
 | **Daily Reviews** | 209 (May 2024 - Feb 2026) |
 | **Learning Material PDFs** | 1,496 |
 | **Learning Categories** | 23 |
@@ -403,16 +403,16 @@ For detailed documentation, see [.repo-tools/scripts/README.md](.repo-tools/scri
 ```
 scientific-resources/
 ├── mike-paper-reviews-all/          # Main review collection
-│   ├── split-hebrew-reviews-md/     # 718 Hebrew review markdown files ⭐
+│   ├── split-hebrew-reviews-md/     # 719 Hebrew review markdown files ⭐
 │   │   ├── Review_001.md
 │   │   ├── Review_002.md
 │   │   └── ... → Review_720.md
-│   ├── split-english-reviews-md/    # 351 English review markdown files
-│   ├── split-reviews-docx/          # 614 DOCX source files
+│   ├── split-english-reviews-md/    # 352 English review markdown files
+│   ├── split-reviews-docx/          # 615 DOCX source files
 │   │   ├── Review_001.docx
 │   │   └── ... → Review_720.docx
 │   ├── reviews_metadata/            # Auto-updated metadata (100% coverage) 🤖
-│   │   ├── paper_with_links.csv     # 696 reviews with links
+│   │   ├── paper_with_links.csv     # 697 reviews with links
 │   │   ├── all_paper_titles.txt     # Numbered title list
 │   │   ├── clean_titles_for_search.txt
 │   │   └── reviews_from_208_titles.txt
@@ -449,7 +449,7 @@ scientific-resources/
 ## For Researchers & Students
 
 ### Researchers
-- **Literature Reviews**: 718 analyzed papers with critical insights
+- **Literature Reviews**: 719 analyzed papers with critical insights
 - **Trend Analysis**: Track AI/ML research evolution (2022-2026)
 - **Methodology Examples**: Models for academic analysis
 - **Quick Reference**: Searchable metadata for rapid paper discovery
