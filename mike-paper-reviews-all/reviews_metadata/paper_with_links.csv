@@ -615,5 +615,105 @@ Review_613,Gefen: Optimized Stochastic Optimizer,https://arxiv.org/abs/2606.1389
 Review_614,Integrating Semantic and Statistical Features for Authorial Clustering of Qumran,https://aclanthology.org/2025.alp-1.2/
 Review_615,Towards a Science of Scaling Agent Systems,https://arxiv.org/abs/2512.08296
 Review_616,ArgMaxRL: Generalizing MaxRL to Continuous Rewards,
+Review_617,Navier-Stokes lost in translation: Why Lean verification of AI autoformalisation does not guarantee correct natural language proofs,https://arxiv.org/abs/2610.08144
 Review_618,"Outcome-Based RL Provably Leads Transformers to Reason, but Only With the Right Data",https://arxiv.org/abs/2601.15158
 Review_619,Rosa: A Robotics Foundation Model Serving System for Robot Factories,https://arxiv.org/abs/2607.01088
+Review_622,Solve the Loop: Attractor Models for Language and Reasoning,https://arxiv.org/abs/2605.12466
+Review_623,A Single Neuron Is Sufficient to Bypass Safety Alignment in Large Language Models,https://arxiv.org/abs/2605.08513
+Review_624,Negation Neglect: When models fail to learn negations in training,https://arxiv.org/abs/2605.13829
+Review_625,LLMs Improving LLMs: Agentic Discovery for Test-Time Scaling,https://arxiv.org/abs/2605.08083
+Review_626,"Symmetry-Compatible Principle for Optimizer Design: Embeddings, LM Heads, SwiGLU MLPs, and MoE Routers",https://arxiv.org/abs/2605.18106
+Review_627,A Bitter Lesson for Data Filtering,https://arxiv.org/abs/2605.19407
+Review_628,Advancing Mathematics Research with AI-Driven Formal Proof Search,https://arxiv.org/abs/2605.22763
+Review_629,Probabilistic Tiny Recursive Model,https://arxiv.org/abs/2605.19943
+Review_630,Do Language Models Need Sleep? Offline Recurrence for Improved Online Inference,https://arxiv.org/abs/2605.26099
+Review_631,Nonsense Helps: Prompt Space Perturbation Broadens Reasoning Exploration,https://arxiv.org/abs/2605.05566
+Review_632,Efficient Pre-Training of LLMs through Truncated SVD Representations,https://arxiv.org/abs/2605.28573
+Review_633,Self-Improving Language Models with Bidirectional Evolutionary Search,https://arxiv.org/abs/2605.28814
+Review_634,Janus-LoRA: A Balanced Low-Rank Adaptation for Continual Learning,https://arxiv.org/abs/2605.28495
+Review_635,Self-Harness: Harnesses That Improve Themselves,https://arxiv.org/abs/2606.09498
+Review_636,The Topological Trouble With Transformers,https://arxiv.org/abs/2604.17121
+Review_637,A Formally Verified Library of Mathematical Finance in Lean 4,https://arxiv.org/abs/2606.01356
+Review_638,Steered LLM Activations are Non-Surjective,https://arxiv.org/abs/2604.09839
+Review_639,Contribution Weights: A Geometrical Analysis of Self-Attention Transformers,https://arxiv.org/abs/2606.07604
+Review_640,You Don't Need to Run Every Eval,https://arxiv.org/abs/2606.24020
+Review_641,Trajectory-Refined Distillation,https://arxiv.org/abs/2606.08432
+Review_642,DSpark: Confidence-Scheduled Speculative Decoding with Semi-Autoregressive Generation,https://arxiv.org/abs/2607.05147
+Review_643,Revisiting the Platonic Representation Hypothesis: An Aristotelian View,https://arxiv.org/abs/2602.14486
+Review_644,Neuron Populations Exhibit Divergent Selectivity with Scale,https://arxiv.org/abs/2606.03990
+Review_645,Lacuna: A Research Map for Machine Learning,https://arxiv.org/abs/2606.26246
+Review_646,Is One Layer Enough? Training A Single Transformer Layer Can Match Full-Parameter RL Training,https://arxiv.org/abs/2607.01232
+Review_647,Tapered Language Models,https://arxiv.org/abs/2606.23670
+Review_648,A Hippocampus for Linear Attention: An Exact Memory for What the Recurrent State Forgets,https://arxiv.org/abs/2607.02303
+Review_649,Towards Mechanistically Understanding Why Memorized Knowledge Fails to Generalize in Large Language Model Finetuning,https://arxiv.org/abs/2607.08393
+Review_650,NITP: Next Implicit Token Prediction for LLM Pre-training,https://arxiv.org/abs/2605.24956
+Review_651,Intelligence from Learnable Novelty,https://arxiv.org/abs/2607.18433
+Review_652,Hilbert Operator for Progressive Encoding (HOPE): A Mathematical Framework for Deconstructing Learned Representations in Deep Networks,https://arxiv.org/abs/2607.21366
+Review_653,Not All LLM Reasoning is Visible in the Chain-of-Thought,https://arxiv.org/abs/2607.22925
+Review_654,To Retain or to Adapt? Generalizing Continual Learning,https://arxiv.org/abs/2607.05609
+Review_655,Explorative Modeling: Unlocking a Third Pretraining Axis and End-to-End Generation,https://arxiv.org/abs/2607.27372
+Review_656,Emergent Capabilities Arise Randomly from Learning Sparse Attention Patterns,https://arxiv.org/abs/2606.25010
+Review_657,Requential Coding: Pushing the Limits of Model Compression with Self-Generated Training Data,https://arxiv.org/abs/2607.11883
+Review_658,Stealing Reasoning Traces from Proprietary LLM APIs,https://arxiv.org/abs/2608.09867
+Review_659,Lost in Backpropagation: The LM Head is a Gradient Bottleneck,https://arxiv.org/abs/2603.10145
+Review_660,Training AI Scientists to Replicate Research,https://arxiv.org/abs/2608.13331
+Review_661,The Wording Effect: Quantifying Two-Way Drift in LLM Benchmark Performance,https://arxiv.org/abs/2608.11694
+Review_662,Full-bandwidth transformer,https://arxiv.org/abs/2608.08888
+Review_663,The crisis of AI-generated mathematics,https://arxiv.org/abs/2608.02859
+Review_664,Mind Viruses: Self-Propagating Ideas in Multi-Agent LLM Systems,https://arxiv.org/abs/2608.10218
+Review_665,Pandora's AI Model Routing Box: Efficient Allocation with Costly Value Estimation,https://arxiv.org/abs/2608.20316
+Review_666,Recirculation,https://arxiv.org/abs/2608.17981
+Review_667,"Evaluating Skills, Not Just Agents: Agentic Continuous Evaluation of Skills",https://arxiv.org/abs/2608.20614
+Review_668,GRACE: Gradient-guided Coreset Selection for LLM Unlearning,https://arxiv.org/abs/2608.28361
+Review_669,Matryoshka Language Model Suites,https://arxiv.org/abs/2608.09703
+Review_670,AI Research Preference Models,https://arxiv.org/abs/2608.13940
+Review_671,Reflections on the Millennium Problems,https://arxiv.org/abs/2608.24965
+Review_672,"Breaking the Token Ceiling: Distilling Smaller, Stronger Byte Models",https://arxiv.org/abs/2609.12303
+Review_673,Thinking with Looped Flows,https://arxiv.org/abs/2609.11801
+Review_674,Do We Need Adam? Surprisingly Strong and Sparse Reinforcement Learning with SGD in LLMs,https://arxiv.org/abs/2602.07729
+Review_675,Procedural Graphs: Self-Evolving Execution Structures for LLM Agents,https://arxiv.org/abs/2609.09153
+Review_676,"The Embedder's Dilemma: LLMs Are Better, but at What Cost?",https://arxiv.org/abs/2608.12875
+Review_677,Learning to Discover Interesting Mathematics,https://arxiv.org/abs/2609.28603
+Review_678,Self-Play Pretraining with Zero Data,https://arxiv.org/abs/2609.30063
+Review_679,How Overconfidence in Initial Choices and Underconfidence Under Criticism Modulate Change of Mind in Large Language Models,https://arxiv.org/abs/2507.03120
+Review_680,To Copy or Not to Copy: Controlling Speculative Decoding via Intrinsic Model Signals,https://arxiv.org/abs/2609.20186
+Review_681,"Et Tu, Brute? Economic Misalignment in Personal AI Agents",https://arxiv.org/abs/2609.24927
+Review_682,Dream-RSI: Recursive Self-Improvement through Evolving Worlds,https://arxiv.org/abs/2609.14858
+Review_683,Beyond Linear Concepts: Discovering and Aligning Non-Linear Concept Manifolds in Large Language Models,https://arxiv.org/abs/2610.01821
+Review_684,You Need Better Attention Priors,https://arxiv.org/abs/2601.15380
+Review_685,Relative Generalization Invariance of LLM Pretraining,https://arxiv.org/abs/2609.33016
+Review_686,Neural Networks Are Already Clean,
+Review_687,You could have invented transformers from memory,
+Review_688,Why is AI-generated language so hard to understand?,https://arxiv.org/abs/2610.29162
+Review_689,AI at a Turning Point: From ChatGPT through Neural Networks to Neuromorphic AI,https://arxiv.org/abs/2610.39796
+Review_690,What Effort Level Should I Choose? On the Economics of Reasoning Effort in LLM Agents,https://arxiv.org/abs/2610.34491
+Review_691,Sparks of Weight-Space Programming: LLMs can natively read & write neural network weights,
+Review_692,Multi-Token Prediction Done Right,https://arxiv.org/abs/2610.38331
+Review_693,Can LLMs redesign themselves as they train?,
+Review_694,Stronger artificial intelligence breakthroughs hasten their own exhaustion,https://arxiv.org/abs/2610.27296
+Review_695,Alien Optimizers: the Bitter Lesson for Optimization,
+Review_696,e-means: outperforming k-means (in one-tenth the epochs),https://arxiv.org/abs/2611.09501
+Review_697,Rethinking Pre-pretraining,https://arxiv.org/abs/2610.40051
+Review_698,AI Reviews Are Biased Towards the Appendix,https://arxiv.org/abs/2611.17811
+Review_699,You don't need long context,https://arxiv.org/abs/2611.05306
+Review_700,The Molecular Structure of Thought: Mapping the Topology of Long Chain-of-Thought Reasoning,https://arxiv.org/abs/2601.06002
+Review_701,"Counterfactual World Models: JEPAs That Reason About ""What If""",https://arxiv.org/abs/2611.24778
+Review_702,Weight-Space Micromachines: Brain Implants for LLMs,
+Review_703,Claude has improved on a longstanding lower bound for the fraction of zeros of the Riemann zeta function that satisfy the Riemann hypothesis,
+Review_704,Long-Horizon AI Research for Grothendieck Constant: A Case Study in Human-AI Mathematical Collaboration,https://arxiv.org/abs/2608.11195
+Review_705,Formalizing Fermat's Last Theorem,
+Review_706,Introducing System One Models & Jev,
+Review_707,Perplexity and Intelligence,https://openai.com/index/perplexity-and-intelligence/
+Review_708,"Mathematical Theory of the Transformer, Volume I: Foundations, Rationality, and the Incremental Transformer",
+Review_709,Energy-Based Transformers are Scalable Learners and Thinkers,https://arxiv.org/abs/2507.02092
+Review_710,Some remarks on Talagrand's convolution conjecture,https://arxiv.org/abs/2609.11290
+Review_711,The irrationality exponent of π is 2,
+Review_712,An Upper Bound of 9/4 for the Matrix Multiplication Exponent,
+Review_713,Integer multiplication below n log n,
+Review_714,Z is Diophantine in Q,
+Review_715,'Ahead of his time': AI helps unlock discoveries hidden in notebooks of man who transformed maths,
+Review_716,Near-Quadratic Sample Compression for All VC Classes,https://arxiv.org/abs/2611.25011
+Review_717,VP ≠ VNP over every field,
+Review_718,The matrix multiplication exponent is nine fourths,
+Review_719,The logarithmic exponent of finite Fourier transforms,
+Review_720,An exponential bound for sunflowers,

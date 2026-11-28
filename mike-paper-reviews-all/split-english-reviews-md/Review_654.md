@@ -1,0 +1,17 @@
+Review 654: We were always taught that the biggest enemy of models is Catastrophic Forgetting.
+Mike's daily paper review: 02.08.26, review 654
+To Retain or to Adapt? Generalizing Continual Learning
+
+Most research in the field of Continual Learning assumes that the supreme and self-evident goal is to make the model remember everything.
+
+But what if this obsessive pursuit of perfect memory is exactly what is holding your systems back?
+
+A new paper flips the table on this paradigm. Until today, the default approach was Joint-Task Learning, a strategy in which the model tries to preserve high performance on all the past tasks it has ever seen. This approach secretly assumes that the future will always look exactly like the past. But in the real world, data moves and we have constant Distribution drift (in this paper called distributional shift). When you force a model to remember old information in a rapidly changing environment, the past becomes a weight, constituting a kind of bias (or regularization), that prevents fast adaptation to new information. It is like trying to write modern code while your brain insists on mixing in COBOL syntax (sorry if there are people in the audience too young to know what COBOL is).
+
+Let us dive into the technical depth: the researchers break down this dilemma through an interesting metric they call Transfer Efficiency. In practice, a battle between two engineering forces is taking place here. On one side, learning a completely new task from scratch carries a heavy penalty of time and resources called Transient Error. Of course, memory from the past gives us a Warm-start advantage that helps the optimization take off. On the other side, when the new data no longer matches the old, this memory starts generating instability that simply drags performance down. The paper proves that there is a threshold point, a sort of expiration date, beyond which historical knowledge stops being an advantage and becomes a burden that interferes with optimization.
+
+So how do you actually know when memory starts hurting us? Here the researchers introduce into the equation a measure called growth rate, which describes the rate at which our environment changes. If the environment moves fast (for example user behavior or trends that change day by day), the gap between what the model once learned and the current reality becomes unbridgeable. Trying to force the network's weights to find a good compromise for both the past and the future is simply doomed to fail. In such situations, an optimization that starts from a clean slate quickly manages to overtake solutions that try to lean by force on expired prior knowledge. As a proof of concept, they present the Window algorithm, which knows how to adjust the depth of its memory dynamically to the rate of change of the environment. It simply understands on its own when it is time to let go.
+
+💡 Mike's takeaway: It is time to stop treating forgetting as a disease that must be cured at all costs. In dynamic, changing environments, letting go of irrelevant knowledge is a necessary survival feature for staying flexible. Instead of forcing our models to be compulsive hoarders of historical data, we need to give them the tools to predict what is truly worth their memory.
+
+https://arxiv.org/abs/2607.05609

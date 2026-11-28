@@ -614,5 +614,105 @@
 614. Integrating Semantic and Statistical Features for Authorial Clustering of Qumran
 615. Towards a Science of Scaling Agent Systems
 616. ArgMaxRL: Generalizing MaxRL to Continuous Rewards
+617. Navier-Stokes lost in translation: Why Lean verification of AI autoformalisation does not guarantee correct natural language proofs
 618. Outcome-Based RL Provably Leads Transformers to Reason, but Only With the Right Data
 619. Rosa: A Robotics Foundation Model Serving System for Robot Factories
+622. Solve the Loop: Attractor Models for Language and Reasoning
+623. A Single Neuron Is Sufficient to Bypass Safety Alignment in Large Language Models
+624. Negation Neglect: When models fail to learn negations in training
+625. LLMs Improving LLMs: Agentic Discovery for Test-Time Scaling
+626. Symmetry-Compatible Principle for Optimizer Design: Embeddings, LM Heads, SwiGLU MLPs, and MoE Routers
+627. A Bitter Lesson for Data Filtering
+628. Advancing Mathematics Research with AI-Driven Formal Proof Search
+629. Probabilistic Tiny Recursive Model
+630. Do Language Models Need Sleep? Offline Recurrence for Improved Online Inference
+631. Nonsense Helps: Prompt Space Perturbation Broadens Reasoning Exploration
+632. Efficient Pre-Training of LLMs through Truncated SVD Representations
+633. Self-Improving Language Models with Bidirectional Evolutionary Search
+634. Janus-LoRA: A Balanced Low-Rank Adaptation for Continual Learning
+635. Self-Harness: Harnesses That Improve Themselves
+636. The Topological Trouble With Transformers
+637. A Formally Verified Library of Mathematical Finance in Lean 4
+638. Steered LLM Activations are Non-Surjective
+639. Contribution Weights: A Geometrical Analysis of Self-Attention Transformers
+640. You Don't Need to Run Every Eval
+641. Trajectory-Refined Distillation
+642. DSpark: Confidence-Scheduled Speculative Decoding with Semi-Autoregressive Generation
+643. Revisiting the Platonic Representation Hypothesis: An Aristotelian View
+644. Neuron Populations Exhibit Divergent Selectivity with Scale
+645. Lacuna: A Research Map for Machine Learning
+646. Is One Layer Enough? Training A Single Transformer Layer Can Match Full-Parameter RL Training
+647. Tapered Language Models
+648. A Hippocampus for Linear Attention: An Exact Memory for What the Recurrent State Forgets
+649. Towards Mechanistically Understanding Why Memorized Knowledge Fails to Generalize in Large Language Model Finetuning
+650. NITP: Next Implicit Token Prediction for LLM Pre-training
+651. Intelligence from Learnable Novelty
+652. Hilbert Operator for Progressive Encoding (HOPE): A Mathematical Framework for Deconstructing Learned Representations in Deep Networks
+653. Not All LLM Reasoning is Visible in the Chain-of-Thought
+654. To Retain or to Adapt? Generalizing Continual Learning
+655. Explorative Modeling: Unlocking a Third Pretraining Axis and End-to-End Generation
+656. Emergent Capabilities Arise Randomly from Learning Sparse Attention Patterns
+657. Requential Coding: Pushing the Limits of Model Compression with Self-Generated Training Data
+658. Stealing Reasoning Traces from Proprietary LLM APIs
+659. Lost in Backpropagation: The LM Head is a Gradient Bottleneck
+660. Training AI Scientists to Replicate Research
+661. The Wording Effect: Quantifying Two-Way Drift in LLM Benchmark Performance
+662. Full-bandwidth transformer
+663. The crisis of AI-generated mathematics
+664. Mind Viruses: Self-Propagating Ideas in Multi-Agent LLM Systems
+665. Pandora's AI Model Routing Box: Efficient Allocation with Costly Value Estimation
+666. Recirculation
+667. Evaluating Skills, Not Just Agents: Agentic Continuous Evaluation of Skills
+668. GRACE: Gradient-guided Coreset Selection for LLM Unlearning
+669. Matryoshka Language Model Suites
+670. AI Research Preference Models
+671. Reflections on the Millennium Problems
+672. Breaking the Token Ceiling: Distilling Smaller, Stronger Byte Models
+673. Thinking with Looped Flows
+674. Do We Need Adam? Surprisingly Strong and Sparse Reinforcement Learning with SGD in LLMs
+675. Procedural Graphs: Self-Evolving Execution Structures for LLM Agents
+676. The Embedder's Dilemma: LLMs Are Better, but at What Cost?
+677. Learning to Discover Interesting Mathematics
+678. Self-Play Pretraining with Zero Data
+679. How Overconfidence in Initial Choices and Underconfidence Under Criticism Modulate Change of Mind in Large Language Models
+680. To Copy or Not to Copy: Controlling Speculative Decoding via Intrinsic Model Signals
+681. Et Tu, Brute? Economic Misalignment in Personal AI Agents
+682. Dream-RSI: Recursive Self-Improvement through Evolving Worlds
+683. Beyond Linear Concepts: Discovering and Aligning Non-Linear Concept Manifolds in Large Language Models
+684. You Need Better Attention Priors
+685. Relative Generalization Invariance of LLM Pretraining
+686. Neural Networks Are Already Clean
+687. You could have invented transformers from memory
+688. Why is AI-generated language so hard to understand?
+689. AI at a Turning Point: From ChatGPT through Neural Networks to Neuromorphic AI
+690. What Effort Level Should I Choose? On the Economics of Reasoning Effort in LLM Agents
+691. Sparks of Weight-Space Programming: LLMs can natively read & write neural network weights
+692. Multi-Token Prediction Done Right
+693. Can LLMs redesign themselves as they train?
+694. Stronger artificial intelligence breakthroughs hasten their own exhaustion
+695. Alien Optimizers: the Bitter Lesson for Optimization
+696. e-means: outperforming k-means (in one-tenth the epochs)
+697. Rethinking Pre-pretraining
+698. AI Reviews Are Biased Towards the Appendix
+699. You don't need long context
+700. The Molecular Structure of Thought: Mapping the Topology of Long Chain-of-Thought Reasoning
+701. Counterfactual World Models: JEPAs That Reason About "What If"
+702. Weight-Space Micromachines: Brain Implants for LLMs
+703. Claude has improved on a longstanding lower bound for the fraction of zeros of the Riemann zeta function that satisfy the Riemann hypothesis
+704. Long-Horizon AI Research for Grothendieck Constant: A Case Study in Human-AI Mathematical Collaboration
+705. Formalizing Fermat's Last Theorem
+706. Introducing System One Models & Jev
+707. Perplexity and Intelligence
+708. Mathematical Theory of the Transformer, Volume I: Foundations, Rationality, and the Incremental Transformer
+709. Energy-Based Transformers are Scalable Learners and Thinkers
+710. Some remarks on Talagrand's convolution conjecture
+711. The irrationality exponent of π is 2
+712. An Upper Bound of 9/4 for the Matrix Multiplication Exponent
+713. Integer multiplication below n log n
+714. Z is Diophantine in Q
+715. 'Ahead of his time': AI helps unlock discoveries hidden in notebooks of man who transformed maths
+716. Near-Quadratic Sample Compression for All VC Classes
+717. VP ≠ VNP over every field
+718. The matrix multiplication exponent is nine fourths
+719. The logarithmic exponent of finite Fourier transforms
+720. An exponential bound for sunflowers

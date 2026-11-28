@@ -11,7 +11,7 @@ and keep output tight. Override only with a stated reason.
 
 ## What This Repo Is
 
-A curated knowledge base of 618+ AI/ML paper reviews (Hebrew primary, English secondary), learning materials, and presentations. The repo is primarily a content repository with Python automation tooling for processing, metadata management, and cross-platform publishing (Telegram, Discord, Twitter/X).
+A curated knowledge base of 718+ AI/ML paper reviews (Hebrew primary, English secondary), learning materials, and presentations. The repo is primarily a content repository with Python automation tooling for processing, metadata management, and cross-platform publishing (Telegram, Discord, Twitter/X).
 
 ## Key Architecture
 
@@ -27,8 +27,8 @@ A curated knowledge base of 618+ AI/ML paper reviews (Hebrew primary, English se
 
 ### Review File Conventions
 - Naming: `Review_NNN.md` / `Review_NNN.docx` (zero-padded 3 digits)
-- Hebrew reviews in `mike-paper-reviews-all/split-hebrew-reviews-md/` (618 files, primary)
-- English reviews in `mike-paper-reviews-all/split-english-reviews-md/` (251 files)
+- Hebrew reviews in `mike-paper-reviews-all/split-hebrew-reviews-md/` (718 files, primary)
+- English reviews in `mike-paper-reviews-all/split-english-reviews-md/` (351 files)
 - DOCX sources in `mike-paper-reviews-all/split-reviews-docx/`
 - Reviews contain Hebrew header, English paper title as "Review NNN: Title", paper link (arxiv/doi/etc)
 

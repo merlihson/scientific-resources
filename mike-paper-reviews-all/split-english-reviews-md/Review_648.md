@@ -1,0 +1,17 @@
+Review 648: Linear attention erases critical data. Let's admit it 🤯
+Mike's daily paper review: 12.07.26, review 648
+A Hippocampus for Linear Attention: An Exact Memory for What the Recurrent State Forgets
+
+We are lying to ourselves about linear Attention models, and it is time to admit the truth: compressing tens or hundreds of thousands of tokens into a pre-allocated memory simply erases critical data for us. 🤯
+
+In the last year the industry has been flying on State Space Model (SSM for short, like Mamba, which I reviewed at length at the time) and linear Attention architectures. Their promise was a dream: a nearly infinite context window without burning the server's memory. But in real-world practice they have a fundamental failure. These models work a bit like a fixed-size zip file: when they fill up, every new Token that is read simply overwrites the old information. If you ask the model to retrieve a specific fact from tens of thousands of tokens ago in Needle in a haystack tests, it will probably return a hallucination, simply because the information was overwritten and disappeared.
+
+Here comes a new and rather cute paper presenting HOLA (Hippocampal Linear Attention). The researchers took inspiration from the human brain: our cortex (Neocortex) is a champion at compressing general patterns from many experiences, but the hippocampus is responsible for remembering specific, precise events in a single "shot". So they did exactly that and connected an artificial hippocampus to the model. Instead of relying only on the compressed memory, they added a small cache that stores, selectively, only what is really important.
+
+🔍 Deep-dive paragraph (the non-boring one): how does it work under the hood? The trick here is not just to save the latest tokens we saw, but to teach the cache to recognize "surprise". When the model reads a new token, it checks how well its compressed memory managed to predict it. If the token brought completely new information that forced the model to perform a massive update to its internal state (a high prediction error), the model understands that this is a critical item of information that cannot be compressed, and keeps an exact copy of it. And so that the model can retrieve this information without it becoming a blurry average, they incorporated a boring normalization "trick" (RMSNorm) that allows sharp, surgical and precise retrieval.
+
+The results in the field are not bad (well, you have to justify writing the paper). On a model of 340 million parameters, HOLA improved the perplexity of the base model and achieved better results even than a traditional transformer model that uses full attention. In tests of retrieving information from texts of 32K tokens, the basic linear model collapsed completely to a 14% success rate, while HOLA retrieved the information like a ninja and maintained a stable 58%. All this at a negligible computational cost of about 5% extra memory. A bit like having your cake and eating it too, just in a "deep-learning" version.
+
+💡 Mike's summary: we are on the way to the era of hybrid memory. HOLA proves that you do not need to keep the entire conversation history in memory to remember precise details. It is enough to mathematically identify which tokens really surprised the model, and keep only them. An elegant solution that changes the rules of the game for efficient models.
+
+https://arxiv.org/abs/2607.02303
