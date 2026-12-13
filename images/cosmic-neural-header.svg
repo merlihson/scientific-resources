@@ -184,7 +184,7 @@
     <!-- Box 1: Papers -->
     <g transform="translate(-340, 0)">
       <rect x="-70" y="-35" width="140" height="70" rx="10" fill="#0d1117" stroke="#58a6ff" stroke-width="2"/>
-      <text x="0" y="-5" text-anchor="middle" font-family="'SF Pro Display', 'Segoe UI', system-ui, sans-serif" font-size="28" font-weight="700" fill="#58a6ff">612+</text>
+      <text x="0" y="-5" text-anchor="middle" font-family="'SF Pro Display', 'Segoe UI', system-ui, sans-serif" font-size="28" font-weight="700" fill="#58a6ff">719+</text>
       <text x="0" y="20" text-anchor="middle" font-family="'SF Pro Display', 'Segoe UI', system-ui, sans-serif" font-size="11" fill="#8b949e" letter-spacing="1">PAPER REVIEWS</text>
     </g>
 
