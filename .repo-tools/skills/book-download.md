@@ -143,7 +143,7 @@ After updating, verify consistency:
 
 See `learning-materials/repos/book_repos.md` for the full list (single source of truth).
 
-**Summary**: 840+ books from 29+ repos processed. Collection: 1,459 PDFs.
+**Summary**: 840+ books from 29+ repos processed. Collection: 1,518 PDFs.
 
 ## Error Scenarios
 
@@ -156,4 +156,4 @@ See `learning-materials/repos/book_repos.md` for the full list (single source of
 
 ---
 
-**Last Updated:** 2026-04-02
+**Last Updated:** 2026-12-13

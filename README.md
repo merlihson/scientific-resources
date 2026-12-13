@@ -5,7 +5,7 @@
 <br>
 
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](http://creativecommons.org/publicdomain/zero/1.0/)
-[![Last Updated](https://img.shields.io/badge/Updated-November_2026-success.svg)](#)
+[![Last Updated](https://img.shields.io/badge/Updated-December_2026-success.svg)](#)
 [![Contributions Welcome](https://img.shields.io/badge/Contributions-Welcome-brightgreen.svg)](METADATA_UPDATE_PROCESS.md)
 
 **Your one-stop knowledge base for AI/ML research, learning, and reference**
@@ -31,7 +31,7 @@
 <sub>From ML basics to<br>quantum computing</sub>
 </td>
 <td align="center" width="25%">
-<h3>🎯 1,496 PDFs</h3>
+<h3>🎯 1,518 PDFs</h3>
 <b>Resources</b><br>
 <sub>13 GB of books,<br>cheat sheets & more</sub>
 </td>
@@ -67,8 +67,8 @@
 
 This repository is a **curated knowledge base** for AI/ML researchers, students, and practitioners. It contains:
 
-- **612 comprehensive paper reviews** covering cutting-edge AI/ML research (2022-2026)
-- **23 learning categories** with 1,496 PDFs spanning machine learning, mathematics, algorithms, and more
+- **719 comprehensive paper reviews** covering cutting-edge AI/ML research (2022-2026)
+- **23 learning categories** with 1,518 PDFs spanning machine learning, mathematics, algorithms, and more
 - **14 research presentations** on deep learning architectures
 - **Searchable metadata indices** for quick paper discovery
 - **Python tooling** for document processing and automation
@@ -132,16 +132,16 @@ The core collection containing **719 individual paper reviews** in multiple form
 
 ### `learning-materials/`
 
-**22 specialized categories** with 1,496 PDFs (13 GB) of educational resources:
+**22 specialized categories** with 1,518 PDFs (13 GB) of educational resources:
 
 <table>
 <tr>
 <td width="50%">
 
 #### Core AI/ML
-- `machine learning/` - 14 subcategories (518 PDFs)
-  - Broad ML materials (259)
-  - Deep neural nets (74)
+- `machine learning/` - 14 subcategories (527 PDFs)
+  - Broad ML materials (262)
+  - Deep neural nets (79)
   - ML concepts & algorithms (53)
   - Reinforcement learning (21)
   - NLP (50)
@@ -152,7 +152,7 @@ The core collection containing **719 individual paper reviews** in multiple form
 <td width="50%">
 
 #### Mathematics & CS
-- `math/` - 27 subcategories (511 PDFs)
+- `math/` - 27 subcategories (520 PDFs)
   - Probability & stats, linear algebra, optimization
   - Analysis, abstract algebra, physics, calculus
   - Combinatorics, topology, game theory, and more
@@ -167,11 +167,11 @@ The core collection containing **719 individual paper reviews** in multiple form
 <td>
 
 #### Programming & Tools
-- `programming/` - 17 subcategories (146 PDFs)
+- `programming/` - 17 subcategories (148 PDFs)
   - Python, R & Scala, PyTorch, TensorFlow, scikit-learn
   - Software design, Git, NumPy, pandas, and more
-- `python-ml-math/` - Integrated tutorials (47 PDFs)
-- `data engineering/` - Pipelines & processing (50 PDFs)
+- `python-ml-math/` - Integrated tutorials (48 PDFs)
+- `data engineering/` - Pipelines & processing (51 PDFs)
 - `MLOps/` - ML operations
 - `kubernetes/` - Container orchestration
 - `sql/` - Database queries
@@ -388,7 +388,7 @@ For detailed documentation, see [.repo-tools/scripts/README.md](.repo-tools/scri
 | **English Reviews (Markdown)** | 352 files |
 | **Reviews with Paper Links** | 697 (100% coverage!) |
 | **Daily Reviews** | 209 (May 2024 - Feb 2026) |
-| **Learning Material PDFs** | 1,496 |
+| **Learning Material PDFs** | 1,518 |
 | **Learning Categories** | 23 |
 | **Presentations** | 14 |
 | **Total Repository Size** | ~17 GB |
@@ -421,12 +421,12 @@ scientific-resources/
 │       ├── old-docx/                # Old batch DOCX files
 │       └── archive-reviews/         # Legacy individual PDFs
 │
-├── learning-materials/              # Educational resources (13 GB, 1,496 PDFs)
-│   ├── machine learning/            # 14 subcategories, 518 PDFs
-│   ├── math/                        # 27 subcategories, 511 PDFs
-│   ├── programming/                 # 17 subcategories, 146 PDFs
-│   ├── python-ml-math/              # Math for ML & DS, 47 PDFs
-│   ├── data engineering/            # Pipelines & processing, 50 PDFs
+├── learning-materials/              # Educational resources (13 GB, 1,518 PDFs)
+│   ├── machine learning/            # 14 subcategories, 527 PDFs
+│   ├── math/                        # 27 subcategories, 520 PDFs
+│   ├── programming/                 # 17 subcategories, 148 PDFs
+│   ├── python-ml-math/              # Math for ML & DS, 48 PDFs
+│   ├── data engineering/            # Pipelines & processing, 51 PDFs
 │   ├── algorithms/                  # Data structures & algorithms
 │   ├── interview preparation/       # Career resources
 │   ├── repos/                       # Book source repos tracking
@@ -455,7 +455,7 @@ scientific-resources/
 - **Quick Reference**: Searchable metadata for rapid paper discovery
 
 ### Students
-- **Structured Learning**: 22 categories with 1,496 PDFs of educational materials
+- **Structured Learning**: 22 categories with 1,518 PDFs of educational materials
 - **Academic Writing**: Examples of comprehensive paper reviews
 - **Interview Prep**: 32+ resources for ML/DS interviews
 - **Practical Skills**: Programming, SQL, data engineering tutorials
